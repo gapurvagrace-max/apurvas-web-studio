@@ -1,1 +1,257 @@
 
+
+/* =========================
+   GRACE WEB STUDIO
+   Dark Cinematic Design
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #0b0b0d;
+    color: #f5f2ed;
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+
+header {
+    width: 100%;
+    padding: 25px 8%;
+    border-bottom: 1px solid #252528;
+    background: #0b0b0d;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #b69a75;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    color: #aaa;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #c9a77c;
+}
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 100px 12%;
+    background:
+        radial-gradient(
+            circle at 80% 40%,
+            #29201b 0%,
+            #151211 25%,
+            #0b0b0d 65%
+        );
+}
+
+.subtitle {
+    color: #b69a75;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 7vw, 85px);
+    line-height: 1.15;
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #c2a17b;
+    font-style: italic;
+}
+
+.hero-text {
+    color: #aaa;
+    max-width: 480px;
+    margin-bottom: 35px;
+    font-size: 15px;
+}
+
+/* BUTTON */
+
+.btn {
+    display: inline-block;
+    width: fit-content;
+    padding: 13px 28px;
+    border: 1px solid #b69a75;
+    color: #d6b995;
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    background: #b69a75;
+    color: #0b0b0d;
+}
+
+/* ABOUT SECTION */
+
+.about {
+    padding: 120px 12%;
+    border-top: 1px solid #252528;
+}
+
+.about h2,
+.services h2,
+.contact h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 400;
+    margin-bottom: 25px;
+}
+
+.about > p:last-child {
+    max-width: 650px;
+    color: #aaa;
+}
+
+/* SERVICES SECTION */
+
+.services {
+    padding: 100px 12%;
+    background: #111113;
+    border-top: 1px solid #252528;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.service-card {
+    padding: 35px 25px;
+    border: 1px solid #29292c;
+    background: #151517;
+    transition: 0.3s ease;
+}
+
+.service-card:hover {
+    border-color: #b69a75;
+    transform: translateY(-6px);
+}
+
+.service-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.service-card p {
+    color: #999;
+    font-size: 13px;
+}
+
+/* CONTACT SECTION */
+
+.contact {
+    padding: 120px 12%;
+    text-align: center;
+    background: #0b0b0d;
+}
+
+.contact .btn {
+    margin-top: 25px;
+}
+
+.contact p:not(.subtitle) {
+    color: #aaa;
+}
+
+/* FOOTER */
+
+footer {
+    padding: 30px 8%;
+    border-top: 1px solid #252528;
+    display: flex;
+    justify-content: space-between;
+    color: #777;
+    font-size: 11px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 20px 6%;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 10px;
+    }
+
+    .hero {
+        padding: 80px 7%;
+        min-height: 75vh;
+    }
+
+    .about,
+    .services,
+    .contact {
+        padding: 80px 7%;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
